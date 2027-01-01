@@ -48,7 +48,7 @@ Each lab lives in its own folder under the exam domain it covers. Every lab has 
 
 ## Tools
 
-pfSense, Wazuh, Kali Linux, Ubuntu, Wireshark, Nmap, Python, Bash, WireGuard, Pi-hole
+pfSense, Wazuh, Kali Linux, Ubuntu, Wireshark, Nmap, Python, Bash, WireGuard, Pi-hole , Claude
 
 ## Safety and scope
 
